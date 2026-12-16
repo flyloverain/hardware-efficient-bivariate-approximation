@@ -58,7 +58,7 @@ The following function names are used for representative experiments:
 
 | Directory | Target function |
 | --- | --- |
-| `atan2` | $\operatorname{atan2}(x,y)$ |
+| `atan2` | $atan2(x,y)$ |
 | `cbrt_x3_y3` | $\sqrt[3]{x^3+y^3}$ |
 | `inv_sqrt_x2_y2` | $\frac{1}{\sqrt{x^2+y^2}}$ |
 | `sinpi_x_sqrt_y` | $\sin(\pi x)\sqrt{y}$ |
