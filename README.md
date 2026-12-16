@@ -58,14 +58,14 @@ The following function names are used for representative experiments:
 
 | Directory | Target function |
 | --- | --- |
-| `atan2` | \(\operatorname{atan2}(x,y)\) |
-| `cbrt_x3_y3` | \(\sqrt[3]{x^3+y^3}\) |
-| `inv_sqrt_x2_y2` | \(\frac{1}{\sqrt{x^2+y^2}}\) |
-| `sinpi_x_sqrt_y` | \(\sin(\pi x)\sqrt{y}\) |
-| `sinpi_xy` | \(\sin(\pi xy)\) |
-| `sqrt_x2_y2` | \(\sqrt{x^2+y^2}\) |
-| `x2_y3` | \(x^2y^3\) |
-| `xy_over_sqrt_x2_y2` | \(\frac{xy}{\sqrt{x^2+y^2}}\) |
+| `atan2` | $\operatorname{atan2}(x,y)$ |
+| `cbrt_x3_y3` | $\sqrt[3]{x^3+y^3}$ |
+| `inv_sqrt_x2_y2` | $\frac{1}{\sqrt{x^2+y^2}}$ |
+| `sinpi_x_sqrt_y` | $\sin(\pi x)\sqrt{y}$ |
+| `sinpi_xy` | $\sin(\pi xy)$ |
+| `sqrt_x2_y2` | $\sqrt{x^2+y^2}$ |
+| `x2_y3` | $x^2y^3$ |
+| `xy_over_sqrt_x2_y2` | $\frac{xy}{\sqrt{x^2+y^2}}$ |
 
 The argument convention for `atan2`, valid input domains, and exact numeric formats should be checked in the corresponding implementations.
 
@@ -75,8 +75,8 @@ The `2d_method_comparison/` directory contains comparison experiments for the fo
 
 | Directory | Target function |
 | --- | --- |
-| `exp_x_sinpi_y` | \(e^x\sin(\pi y)\) |
-| `x_over_x2_y2` | \(\frac{x}{x^2+y^2}\) |
+| `exp_x_sinpi_y` | $e^x\sin(\pi y)$ |
+| `x_over_x2_y2` | $\frac{x}{x^2+y^2}$ |
 
 To make results comparable, use consistent numerical formats, input domains, and accuracy criteria when evaluating different implementations.
 
@@ -92,22 +92,6 @@ Experiments for complex-valued functions are organized by operation and output c
 
 The applicable branches, domains, and numerical conventions should be specified in the source code or experiment documentation.
 
-## Reproducibility
-
-Detailed installation and execution instructions will be added after the final experiment entry points and dependencies are confirmed.
-
-For each experiment, we recommend recording:
-
-1. Software requirements and version numbers.
-2. The exact command or script used to generate the results.
-3. The input domain and test or error-verification procedure.
-4. The target output precision and fixed-point arithmetic settings.
-5. The segmentation configuration and approximation model.
-6. The coefficient-generation and refinement settings.
-7. Error metrics and hardware evaluation conditions, where applicable.
-
-No generic execution command is provided here because the actual entry-point filenames have not yet been verified.
-
 ## Naming Conventions
 
 Directories use lowercase `snake_case` names. Common elements include:
@@ -119,14 +103,3 @@ Directories use lowercase `snake_case` names. Common elements include:
 
 The same target function should use a consistent name across experiments.
 
-## Citation
-
-If this repository supports your research, please cite:
-
-**“Hardware-Efficient Approximation of Bivariate Functions Using Adaptive Segmentation and Coefficient Refinement.”**
-
-Author information, venue, publication year, DOI, and a BibTeX citation will be added after publication details are confirmed.
-
-## License
-
-No license is specified in this README. Add a `LICENSE` file to define permissions for reuse and redistribution.
